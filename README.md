@@ -10,6 +10,42 @@ An AI skill that works like a personal job-search assistant. It:
 
 It works best in **Claude Code** (it can use your browser through the Claude in Chrome extension), and also works in claude.ai, Cursor, Codex and ChatGPT.
 
+## ⚡ Quick install
+
+### Which install is for me?
+
+| Your AI tool | Can it install from just the link? | What you do | Time |
+|---|---|---|---|
+| **Claude Code** | ✅ Yes | Paste the link and say "install this", **or** run the two `/plugin` commands below | 1 min |
+| **Cursor** (Agent) | ✅ Yes | Paste the link and say "install this" (it runs the installer), then open `~/JobSearch` | 2 min |
+| **Codex / Gemini CLI / Windsurf / other terminal agents** | ✅ Yes | Paste the link and say "install this", then open `~/JobSearch` | 2 min |
+| **Any computer, no AI yet** | ✅ One command | Run the `curl` (Mac/Linux) or `irm` (Windows) command below | 1 min |
+| **claude.ai** (web/desktop) | ❌ No | Download the `.skill` file → Settings → Capabilities → Skills → Upload | 2 min |
+| **ChatGPT** | ❌ No | Create a Project, paste the instructions, upload the files ([guide](adapters/chatgpt/SETUP.md)) | 5 min |
+
+Whatever you use, finish by saying **"Set up my job-search profile"**. It will interview you once.
+
+### Commands
+
+**Easiest: let your AI do it.** In Claude Code, Cursor, Codex or any AI agent with a terminal, paste:
+> Install the skill from https://github.com/fifitrujilloPD/job-application-assistant (follow AGENT_INSTALL.md), then set up my profile.
+
+**Claude Code plugin** (gets updates):
+```
+/plugin marketplace add fifitrujilloPD/job-application-assistant
+/plugin install job-application-assistant@job-application-assistant
+```
+
+**One command in a terminal:**
+- macOS / Linux: `curl -fsSL https://raw.githubusercontent.com/fifitrujilloPD/job-application-assistant/main/install/remote-install.sh | bash`
+- Windows (PowerShell): `irm https://raw.githubusercontent.com/fifitrujilloPD/job-application-assistant/main/install/remote-install.ps1 | iex`
+
+**claude.ai:** download [`job-application-assistant.skill`](https://github.com/fifitrujilloPD/job-application-assistant/raw/main/dist/job-application-assistant.skill) → Settings → Capabilities → Skills → Upload.
+
+**ChatGPT:** see [`adapters/chatgpt/SETUP.md`](adapters/chatgpt/SETUP.md) (ChatGPT can't install from a link).
+
+Then say: **"Set up my job-search profile."** Details for each tool are below.
+
 ---
 
 ## How it works

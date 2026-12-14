@@ -7,7 +7,7 @@ param(
 )
 $ErrorActionPreference = "Stop"
 $Repo = Split-Path -Parent $PSScriptRoot
-$Skill = Join-Path $Repo "skill\job-application-assistant"
+$Skill = Join-Path $Repo "skills\job-application-assistant"
 $Name = "job-application-assistant"
 
 function Copy-Skill($Dest) {

@@ -83,6 +83,14 @@ Finish with a summary: how many are ready, which are pending and why, and any ne
 ## Learning over time
 When the user answers a new question (a form field, a correction, a preference), save it in `answers.md` or `preferences.md` so you never ask again. When they correct how you work, add it to `preferences.md` under "How I like to work".
 
+## Installing or sharing this skill
+If the user asks how to install this skill (or share it with someone), explain the option for their tool. Repo: https://github.com/fifitrujilloPD/job-application-assistant
+- **Claude Code:** `/plugin marketplace add fifitrujilloPD/job-application-assistant`, then `/plugin install job-application-assistant@job-application-assistant`. Or paste the repo link and say "install this".
+- **Cursor, Codex, Gemini CLI and other agents with a terminal:** paste the repo link and say "install this". The agent follows `AGENT_INSTALL.md` and runs the installer. Manual: `curl -fsSL https://raw.githubusercontent.com/fifitrujilloPD/job-application-assistant/main/install/remote-install.sh | bash` (Windows: `irm .../install/remote-install.ps1 | iex`).
+- **claude.ai:** download `dist/job-application-assistant.skill` from the repo → Settings → Capabilities → Skills → Upload. (It can't install from a link.)
+- **ChatGPT:** can't install from a link; follow `adapters/chatgpt/SETUP.md` (Project or Custom GPT with the instructions and files).
+- To update: run the installer again (or `/plugin update` in Claude Code). Profile files in the workspace are never overwritten.
+
 ## References
 - `references/onboarding.md`: the setup interview.
 - `references/sources.md`: job sites and search patterns.

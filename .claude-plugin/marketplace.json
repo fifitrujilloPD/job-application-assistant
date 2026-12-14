@@ -1,0 +1,11 @@
+{
+  "name": "job-application-assistant",
+  "owner": {"name": "fifitrujilloPD"},
+  "plugins": [
+    {
+      "name": "job-application-assistant",
+      "source": "./",
+      "description": "Job search assistant: finds jobs, tailors ATS-friendly resumes, fills applications (never submits)."
+    }
+  ]
+}

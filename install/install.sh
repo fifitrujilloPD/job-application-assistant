@@ -16,7 +16,7 @@ while [ $# -gt 0 ]; do
 done
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
-SKILL="$REPO/skill/job-application-assistant"
+SKILL="$REPO/skills/job-application-assistant"
 NAME="job-application-assistant"
 
 copy_skill() {  # $1 = destination skills folder

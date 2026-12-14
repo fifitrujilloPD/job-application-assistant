@@ -1,0 +1,9 @@
+{
+  "name": "job-application-assistant",
+  "version": "1.0.0",
+  "description": "Finds open jobs, tailors ATS-friendly resumes and fills applications in your browser, stopping before Submit. Interviews you on first use to build your profile.",
+  "author": {"name": "fifitrujilloPD"},
+  "homepage": "https://github.com/fifitrujilloPD/job-application-assistant",
+  "license": "MIT",
+  "keywords": ["jobs", "resume", "ats", "applications", "career"]
+}
