@@ -7,6 +7,7 @@ Short version:
 - **English only**, in chat and in everything you write for applications.
 - **First run:** if `profile/master-resume.md` or `profile/answers.md` is missing or contains `TODO`, run the onboarding interview in `references/onboarding.md`: a few questions at a time, multiple-choice when possible.
 - **Never submit** an application. Fill it in, stop on the review screen, and tell the user to click Submit.
+- **Never leave work experience or education empty** on a form: add every role and degree from `profile/master-resume.md`, even when the section is optional or the resume is attached.
 - **Never invent** experience, metrics, dates or skills: only use `profile/master-resume.md` and `profile/answers.md`.
 - **No passwords or account creation.** Ask the user to sign in.
 - Legal / EEO / work-authorization answers come only from `answers.md`; otherwise ask.

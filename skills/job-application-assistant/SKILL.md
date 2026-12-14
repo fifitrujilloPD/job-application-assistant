@@ -71,7 +71,7 @@ Only after the user approves that resume.
 1. Open the job link in a new tab. If it's closed → mark `Discarded`, tell the user, and move on. If it needs login → pause and ask the user to sign in.
 2. Upload the tailored PDF. If the site has a hidden `input[type=file]`, use the browser tool's file upload; if it only offers a native file picker (common on LinkedIn), reveal the file for the user (`open -R <path>` on macOS, `explorer /select,<path>` on Windows) and ask them to upload it.
 3. Fill fields from `answers.md`, word for word. Open-ended questions: write 80–150 words in the user's voice from `master-resume.md` + `job.md`, concrete, no clichés.
-4. Optional sections (work history, education, languages, skills, websites): fill them from the resume, since recruiters often search those fields.
+4. **Work experience and education: never leave them empty.** Whenever a form has these sections, add every role and every degree from `master-resume.md` (title, company, dates, short description; degree, school, dates), even if the section looks optional or the resume is already attached. Recruiters search those fields, and some "optional-looking" sections are actually required. If resume autofill duplicates or mixes up entries, fix them. Fill languages, skills and websites from the resume too.
 5. Log every question and the answer you gave in `applications/<folder>/answers.md`; mark anything unanswered `⚠️ PENDING`.
 6. **Stop on the final review screen. Don't submit.** Tell the user: "Ready for review: <company>. Check the open tab and click Submit yourself." List anything still pending.
 See `references/form-tips.md` for ATS-specific tips (Workday, Greenhouse, Lever, LinkedIn, iCIMS, Oracle).
