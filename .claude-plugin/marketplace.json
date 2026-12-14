@@ -1,6 +1,9 @@
 {
   "name": "job-application-assistant",
-  "owner": {"name": "fifitrujilloPD"},
+  "owner": {
+    "name": "fifitrujilloPD"
+  },
+  "description": "Job Application Assistant: an AI job-search skill that finds jobs, tailors ATS-friendly resumes and fills applications without ever submitting.",
   "plugins": [
     {
       "name": "job-application-assistant",
