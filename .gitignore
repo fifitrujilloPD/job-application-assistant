@@ -1,0 +1,13 @@
+# Personal data must never be committed
+profile/
+applications/
+tracker/
+JobSearch/
+*.xlsx
+*.docx
+*.pdf
+!skill/**/templates/*
+.env
+.DS_Store
+__pycache__/
+*.pyc

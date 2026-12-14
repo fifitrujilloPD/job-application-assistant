@@ -1,0 +1,44 @@
+{
+  "name": "Alex Example",
+  "headline": "Product Designer | Design Systems",
+  "keywords": "product design, design systems, figma, usability testing",
+  "contact": [
+    {"text": "Austin, TX", "url": null},
+    {"text": "+1 555-010-0000", "url": null},
+    {"text": "alex@example.com", "url": "mailto:alex@example.com"},
+    {"text": "linkedin.com/in/alex-example", "url": "https://www.linkedin.com/in/alex-example"},
+    {"text": "alexexample.com", "url": "https://alexexample.com"}
+  ],
+  "summary": "Product Designer with 4 years of experience in B2B SaaS. Led a design system adopted by **3 product teams** and redesigned onboarding, raising activation by **18%**.",
+  "sections": [
+    {
+      "title": "Experience",
+      "entries": [
+        {
+          "title": "Product Designer",
+          "org": "Example Corp, Austin, TX",
+          "dates": "Mar 2023 – Present",
+          "bullets": [
+            "Built and maintain a Figma design system (tokens, variants, documentation) used by 3 product teams.",
+            "Redesigned onboarding after 12 usability tests, raising activation by 18%."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {"title": "B.A., Interaction Design", "org": "State University, Austin, TX", "dates": "Aug 2016 – May 2020", "bullets": []}
+      ]
+    },
+    {
+      "title": "Skills",
+      "lines": [
+        {"label": "Tools", "text": "Figma, FigJam, Jira, Maze"},
+        {"label": "Methods", "text": "Usability Testing, Prototyping, Design Systems, Information Architecture"},
+        {"label": "Languages", "text": "English (Native), Spanish (Intermediate)"}
+      ]
+    }
+  ],
+  "style": {"font": "Calibri", "accent": "0F5573", "body_pt": 9.5}
+}
