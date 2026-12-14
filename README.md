@@ -76,7 +76,7 @@ claude
 and say **"Set up my job-search profile"**. For browser form-filling, install the Claude in Chrome extension and run `/chrome` in Claude Code to connect it.
 
 ### claude.ai (web or desktop app)
-1. Download `job-application-assistant.skill` from the [Releases](../../releases) page (or from `dist/` in this repo).
+1. Download [`dist/job-application-assistant.skill`](https://github.com/fifitrujilloPD/job-application-assistant/raw/main/dist/job-application-assistant.skill).
 2. In Claude: **Settings → Capabilities → Skills → Upload skill**, and choose that file.
 3. Start a chat: **"Set up my job-search profile"** and attach your current resume.
 
